@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International State College of the Philippines</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image" href="favicon.png">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> (02) 1234-5678</span>
+                <span><i class="fas fa-envelope"></i> info@iscp.edu.ph</span>
+            </div>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="ISCP Logo">
+                <div>
+                    <h1>International State College of the Philippines</h1>
+                    <p>Where Your Journey Begins</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#admission">Admission <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#" id="freshman-link">Freshman</a>
+                            <a href="#" id="transferee-link">Transferee</a>
+                            <a href="#" id="graduate-link">Graduate</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#enrollment">Enrollment <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#" id="undergrad-link">Undergraduate Programs</a>
+                            <a href="#" id="grad-link">Graduate Programs</a>
+                        </div>
+                    </li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#" id="login-btn">Portal Login</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li class="mobile-dropdown">
+                <a href="#admission">Admission <i class="fas fa-chevron-down"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="#" id="mobile-freshman-link">Freshman</a>
+                    <a href="#" id="mobile-transferee-link">Transferee</a>
+                    <a href="#" id="mobile-graduate-link">Graduate</a>
+                </div>
+            </li>
+            <li class="mobile-dropdown">
+                <a href="#enrollment">Enrollment <i class="fas fa-chevron-down"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="#" id="mobile-undergrad-link">Undergraduate Programs</a>
+                    <a href="#" id="mobile-grad-link">Graduate Programs</a>
+                </div>
+            </li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#" id="mobile-login-btn">Portal Login</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to International State College of the Philippines</h2>
+                <p>Inspiring the Next Generation of Leaders Through Quality Education and an International Outlook.</p>
+                <a href="#admission" class="btn">Apply Now</a>
+            </div>
+        </section>
+
+        <section class="announcements">
+            <div class="container">
+                <h2>Announcements</h2>
+                <div class="announcement-cards">
+                    <div class="card">
+                        <h3>Enrollment for SY 2023-2024</h3>
+                        <p>Enrollment for the new school year is now open. Check the enrollment section for details.</p>
+                        <a href="#enrollment">Read More</a>
+                    </div>
+                    <div class="card">
+                        <h3>Admission Results</h3>
+                        <p>Results for the first batch of applicants will be released on June 15, 2023.</p>
+                        <a href="#admission">Read More</a>
+                    </div>
+                    <div class="card">
+                        <h3>Programs Offered</h3>
+                        <p>Check what International State College of the Philippines offered to future students.</p>
+                        <a href="#enrollment">Check Programs</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-links">
+            <div class="container">
+                <div class="quick-link">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Academics</h3>
+                    <a href="#enrollment">Explore Programs</a>
+                </div>
+                <div class="quick-link">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Admissions</h3>
+                    <a href="#admission">Apply Now</a>
+                </div>
+                <div class="quick-link">
+                    <i class="fas fa-book"></i>
+                    <h3>Research</h3>
+                    <a href="#">Discover Research</a>
+                </div>
+                <div class="quick-link">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Events</h3>
+                    <a href="#">View Calendar</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission" class="admission-section">
+            <div class="container">
+                <h2>Admission Process</h2>
+                <div class="admission-steps">
+                    <div class="step active" data-step="1">
+                        <span>1</span>
+                        <p>Select Applicant Type</p>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span>2</span>
+                        <p>Create Account</p>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span>3</span>
+                        <p>Complete Information</p>
+                    </div>
+                    <div class="step" data-step="4">
+                        <span>4</span>
+                        <p>Upload Documents</p>
+                    </div>
+                    <div class="step" data-step="5">
+                        <span>5</span>
+                        <p>Submit Application</p>
+                    </div>
+                </div>
+
+                <div class="admission-content" id="step-1">
+                    <h3>Select Your Applicant Type</h3>
+                    <p>Please choose the category that best describes you:</p>
+                    <div class="applicant-types">
+                        <div class="applicant-card" data-type="freshman">
+                            <i class="fas fa-user-graduate"></i>
+                            <h4>Freshman</h4>
+                            <p>For students applying directly from high school</p>
+                        </div>
+                        <div class="applicant-card" data-type="transferee">
+                            <i class="fas fa-exchange-alt"></i>
+                            <h4>Transferee</h4>
+                            <p>For students transferring from another college/university</p>
+                        </div>
+                        <div class="applicant-card" data-type="graduate">
+                            <i class="fas fa-user-tie"></i>
+                            <h4>Graduate</h4>
+                            <p>For students applying to master's or doctoral programs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admission-content hidden" id="step-2">
+                    <h3>Create Your Application Account</h3>
+                    <p>Please provide the following information to create your account:</p>
+                    <form id="registration-form">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" required>
+                        </div>
+                        <button type="submit" class="btn">Apply Now</button>
+                    </form>
+                </div>
+
+                <div class="admission-content hidden" id="step-3">
+                    <h3>Complete Your Information</h3>
+                    <p>Please fill out all required information:</p>
+                    <form id="information-form">
+                        <fieldset>
+                            <legend>Personal Information</legend>
+                            <div class="form-group">
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" name="full-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="birthdate">Date of Birth</label>
+                                <input type="date" id="birthdate" name="birthdate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <textarea id="address" name="address" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact">Contact Number</label>
+                                <input type="tel" id="contact" name="contact" required>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Academic History</legend>
+                            <div class="form-group">
+                                <label for="high-school">High School (For Freshmen)</label>
+                                <input type="text" id="high-school" name="high-school">
+                            </div>
+                            <div class="form-group">
+                                <label for="previous-college">Previous College/University (For Transferees)</label>
+                                <input type="text" id="previous-college" name="previous-college">
+                            </div>
+                            <div class="form-group">
+                                <label for="degree">Degree Earned (For Graduates)</label>
+                                <input type="text" id="degree" name="degree">
+                            </div>
+                            <div class="form-group">
+                                <label for="gpa">GPA</label>
+                                <input type="number" step="0.01" id="gpa" name="gpa" min="1" max="5">
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Extra Curricular Activities</legend>
+                            <div class="form-group">
+                                <label>List your extracurricular activities, awards, and achievements</label>
+                                <textarea id="extracurricular" name="extracurricular"></textarea>
+                            </div>
+                        </fieldset>
+                        <button type="submit" class="btn">Save and Continue</button>
+                    </form>
+                </div>
+
+                <div class="admission-content hidden" id="step-4">
+                    <h3>Upload Required Documents</h3>
+                    <p>Please upload the following documents:</p>
+                    <form id="documents-form">
+                        <div class="form-group">
+                            <label for="transcript">Transcript of Records</label>
+                            <input type="file" id="transcript" name="transcript" accept=".pdf,.doc,.docx" required>
+                            <small>PDF or Word document (max 5MB)</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="recommendation">Recommendation Letters</label>
+                            <input type="file" id="recommendation" name="recommendation" accept=".pdf,.doc,.docx" required>
+                            <small>At least two recommendation letters</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="statement">Personal Statement</label>
+                            <input type="file" id="statement" name="statement" accept=".pdf,.doc,.docx" required>
+                            <small>Your personal essay (500-1000 words)</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="other-docs">Other Supporting Documents</label>
+                            <input type="file" id="other-docs" name="other-docs" accept=".pdf,.doc,.docx,.jpg,.png">
+                            <small>Any additional documents you want to include</small>
+                        </div>
+                        <button type="submit" class="btn">Submit Application</button>
+                    </form>
+                </div>
+
+                <div class="admission-content hidden" id="step-5">
+                    <div class="submission-complete">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Application Submitted Successfully!</h3>
+                        <p>Thank you for applying to International State College of the Philippines. Your application has been received and is being processed.</p>
+                        <p>You can log in to your portal account to check the status of your application and documents.</p>
+                        <a href="#" class="btn" id="portal-login-btn">Go to Portal Login</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="enrollment" class="enrollment-section">
+            <div class="container">
+                <h2>Programs Offered</h2>
+                <div class="program-tabs">
+                    <button class="tab-btn active" data-tab="undergrad">Undergraduate Programs</button>
+                    <button class="tab-btn" data-tab="grad">Graduate Programs</button>
+                </div>
+
+                <div class="tab-content active" id="undergrad">
+                    <div class="program-cards">
+                        <div class="program-card">
+                            <h3>BS Computer Science</h3>
+                            <p>Comprehensive program covering software development, algorithms, and computer systems.</p>
+                            <a href="#bs-computer-science" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Information Technology</h3>
+                            <p>Focuses on information systems, networking, and IT infrastructure management.</p>
+                            <a href="#bs-information-tech" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Psychology</h3>
+                            <p>Study of human behavior and mental processes with various applications.</p>
+                            <a href="#bs-psychology" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BA Psychology</h3>
+                            <p>Liberal arts approach to psychology with emphasis on research and theory.</p>
+                            <a href="#ba-psychology" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Architecture</h3>
+                            <p>Professional program preparing students for architectural practice and licensure.</p>
+                            <a href="#bs-architecture" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Nursing</h3>
+                            <p>Prepares students for professional nursing practice and healthcare leadership.</p>
+                            <a href="#bs-nursing" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Secondary Education</h3>
+                            <div class="major-dropdown">
+                                <select>
+                                    <option value="">View Available Majors</option>
+                                    <option value="science">Science</option>
+                                    <option value="english">English</option>
+                                    <option value="math">Math</option>
+                                    <option value="filipino">Filipino</option>
+                                </select>
+                            </div>
+                            <p>Prepares future secondary school teachers with specialization.</p>
+                            <a href="#bs-education" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Civil Engineering</h3>
+                            <p>Design and construction of infrastructure projects.</p>
+                            <a href="#bs-civil-eng" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Mechanical Engineering</h3>
+                            <p>Design and analysis of mechanical systems and thermal devices.</p>
+                            <a href="#bs-mechanical-eng" class="view-details-btn">View Details</a>
+                        </div>
+                
+                        <div class="program-card">
+                            <h3>BS Geodetic Engineering</h3>
+                            <p>Measurement and representation of the Earth's surface and features.</p>
+                            <a href="#bs-geodetic-eng" class="view-details-btn">View Details</a>
+                        </div>
+                    </div> 
+                </section>
+
+                <div class="tab-content" id="grad">
+                    <div class="program-cards">
+                        <div class="program-card">
+                            <h3>MS Computer Science</h3>
+                            <p>Advanced study in algorithms, artificial intelligence, and systems.</p>
+                            <a href="#" class="program-details">View Details</a>
+                        </div>
+                        <div class="program-card">
+                            <h3>MA Psychology</h3>
+                            <p>Advanced study in psychological theory and research methods.</p>
+                            <a href="#" class="program-details">View Details</a>
+                        </div>
+                        <div class="program-card">
+                            <h3>MS Engineering</h3>
+                            <p>Specializations in civil, mechanical, or electrical engineering.</p>
+                            <a href="#" class="program-details">View Details</a>
+                        </div>
+                        <div class="program-card">
+                            <h3>PhD in Education</h3>
+                            <p>Doctoral program focusing on educational leadership and research.</p>
+                            <a href="#" class="program-details">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About International State College of the Philippines</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Founded in 1985, the International State College of the Philippines (ISCP) is a top-notch school known for quality education, innovation, and global opportunities.</p>
+                        <p>At ISCP, we aim to shape students into skilled professionals and responsible global citizens. We offer a wide range of college and graduate programs in different fields.</p>
+                        <p>What makes ISCP stand out:</p>
+                        <ul>
+                            <li>Expert teachers with real-world experience</li>
+                            <li>Modern facilities and learning tools</li>
+                            <li>Strong industry partnerships for internships and employment opportunities</li>
+                            <li>Fun and active student life</li>
+                            <li>Global network of partner universities for student exchanges</li>
+                        </ul>
+                        <p>Our graduates are known for their professionalism, leadership, and commitment to serving society. Join our community of scholars and innovators shaping the future.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="iscp.jpg" alt="ISCP Campus">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Student Portal Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" name="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="login-password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p class="forgot-password"><a href="#">Forgot Password?</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="portal-modal">
+        <div class="modal-content portal-content">
+            <span class="close-btn">&times;</span>
+            <div class="portal-header">
+                <h2>Student Portal</h2>
+                <div class="portal-user">
+                    <span id="portal-username">Welcome, Applicant</span>
+                    <button id="logout-btn">Logout</button>
+                </div>
+            </div>
+            
+            <div class="portal-tabs">
+                <button class="portal-tab-btn active" data-tab="dashboard">Dashboard</button>
+                <button class="portal-tab-btn" data-tab="application">Application Status</button>
+                <button class="portal-tab-btn" data-tab="documents">Documents</button>
+                <button class="portal-tab-btn" data-tab="decision">Admission Decision</button>
+            </div>
+            
+            <div class="portal-tab-content active" id="portal-dashboard">
+                <h3>Welcome to Your Student Portal</h3>
+                <p>From here you can track your application status, view required documents, and check your admission decision.</p>
+                <div class="portal-status">
+                    <div class="status-card">
+                        <h4>Application Status</h4>
+                        <p id="app-status-text">In Review</p>
+                    </div>
+                    <div class="status-card">
+                        <h4>Documents Status</h4>
+                        <p id="doc-status-text">Pending Review</p>
+                    </div>
+                    <div class="status-card">
+                        <h4>Admission Decision</h4>
+                        <p id="decision-status-text">Pending</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portal-tab-content" id="portal-application">
+                <h3>Application Status</h3>
+                <div class="status-timeline">
+                    <div class="timeline-step complete">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Application Submitted</h4>
+                            <p>Your application has been received</p>
+                            <p class="timeline-date">May 5, 2025</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step complete">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Documents Received</h4>
+                            <p>All required documents have been uploaded</p>
+                            <p class="timeline-date">May 5, 2025</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step active">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Under Review</h4>
+                            <p>Your application is being evaluated</p>
+                            <p class="timeline-date">Expected completion: June 20, 2025</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h4>Decision Released</h4>
+                            <p>Your admission decision will be posted here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portal-tab-content" id="portal-documents">
+                <h3>Document Status</h3>
+                <table class="documents-table">
+                    <thead>
+                        <tr>
+                            <th>Document</th>
+                            <th>Status</th>
+                            <th>Date Received</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Transcript of Records</td>
+                            <td><span class="status-received">Received</span></td>
+                            <td>May 5, 2025</td>
+                            <td>Verified</td>
+                        </tr>
+                        <tr>
+                            <td>Recommendation Letter 1</td>
+                            <td><span class="status-received">Received</span></td>
+                            <td>May 5, 2025</td>
+                            <td>Verified</td>
+                        </tr>
+                        <tr>
+                            <td>Recommendation Letter 2</td>
+                            <td><span class="status-pending">Pending</span></td>
+                            <td>-</td>
+                            <td>Not yet received</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Statement</td>
+                            <td><span class="status-received">Received</span></td>
+                            <td>May 5, 2025</td>
+                            <td>Verified</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="portal-tab-content" id="portal-decision">
+                <div class="decision-pending" id="decision-pending">
+                    <i class="fas fa-hourglass-half"></i>
+                    <h3>Your Admission Decision is Pending</h3>
+                    <p>Your application is still under review. We expect to release decisions by June 20, 2025.</p>
+                    <p>Please check back later or we will notify you via email when a decision has been made.</p>
+                </div>
+                
+                <div class="decision-accepted hidden" id="decision-accepted">
+                    <div class="acceptance-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Congratulations! You've Been Accepted</h3>
+                    </div>
+                    <p>We are pleased to offer you admission to International State College of the Philippines for the Fall 2025 semester.</p>
+                    <p>Program: <strong id="accepted-program">BS Computer Science</strong></p>
+                    <p>Please review your acceptance letter below and confirm your intention to enroll by the deadline.</p>
+                    
+                    <div class="acceptance-actions">
+                        <button class="btn" id="view-letter-btn">View Acceptance Letter</button>
+                        <button class="btn" id="confirm-acceptance-btn">Confirm Acceptance</button>
+                    </div>
+                </div>
+                
+                <div class="decision-rejected hidden" id="decision-rejected">
+                    <div class="rejection-header">
+                        <i class="fas fa-times-circle"></i>
+                        <h3>Admission Decision</h3>
+                    </div>
+                    <p>After careful consideration, we regret to inform you that we are unable to offer you admission at this time.</p>
+                    <p>We appreciate the time and effort you put into your application and encourage you to consider reapplying in the future.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="letter-modal">
+        <div class="modal-content letter-content">
+            <span class="close-btn">&times;</span>
+            <div class="letter-header">
+                <img src="logo.png" alt="ISCP Logo">
+                <div>
+                    <h2>International State College of the Philippines</h2>
+                    <p>Office of Admissions</p>
+                </div>
+            </div>
+            
+            <div class="letter-body">
+                <p class="letter-date">June 15, 2025</p>
+                
+                <p id="letter-student-name">Dear Applicant,</p>
+                
+                <p>On behalf of the Admissions Committee, I am pleased to inform you that you have been accepted for admission to International State College of the Philippines for the Fall 2025 semester.</p>
+                
+                <p>You have been admitted to the <strong id="letter-program">Bachelor of Science in Computer Science</strong> program. This achievement reflects your strong academic record and potential for success in our rigorous academic environment.</p>
+                
+                <p>To secure your place in the incoming class, please confirm your acceptance by July 15, 2025 by logging into your student portal and completing the enrollment confirmation process.</p>
+                
+                <p>We look forward to welcoming you to our campus community. If you have any questions, please don't hesitate to contact the Office of Admissions at admissions@iscp.edu.ph or (02) 1234-5678.</p>
+                
+                <p>Sincerely,</p>
+                
+                <p class="letter-signature">
+                    <strong>Loida Hermosura, MSIT</strong><br>
+                    Director of Admissions<br>
+                    International State College of the Philippines
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="confirmation-modal">
+        <div class="modal-content confirmation-content">
+            <span class="close-btn">&times;</span>
+            <i class="fas fa-check-circle"></i>
+            <h3>Enrollment Confirmed</h3>
+            <p>Thank you for confirming your acceptance to International State College of the Philippines!</p>
+            <p>We've sent enrollment instructions to your registered email address. Please complete all required steps by the specified deadlines.</p>
+            <p>Welcome to the ISCP community!</p>
+            <button class="btn" id="close-confirmation-btn">Close</button>
+        </div>
+    </div>
+
+                    <div id="bs-computer-science" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Computer Science</h2>
+                            <div class="course-details">
+                                <div class="course-overview">
+                                    <h3><i class="fas fa-book-open"></i> Program Overview</h3>
+                                    <p>4-year program focusing on software engineering, artificial intelligence, and computer systems. Includes 400 hours of internship and capstone project.</p>
+                                </div>
+                                <div class="course-highlights">
+                                    <h3><i class="fas fa-star"></i> Key Features</h3>
+                                    <ul>
+                                        <li><strong>Specializations:</strong> Human-Computer Interaction (HCI), Cybersecurity, Software Engineering</li>
+                                        <li><strong>Tools:</strong> Python, Java, C++, JavaScript</li>
+                                        <li><strong>Research Areas:</strong> Robotics and Autonomous Systems, Blockchain</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-information-tech" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Information Technology</h2>
+                            <div class="course-details">
+                                <div class="course-overview">
+                                    <h3><i class="fas fa-server"></i> Program Overview</h3>
+                                    <p>Prepares students for careers in network administration, cloud computing, and enterprise IT systems.</p>
+                                </div>
+                                <div class="course-highlights">
+                                    <h3><i class="fas fa-certificate"></i> Majors Offered</h3>
+                                    <ul>
+                                        <li>Web Development</li>
+                                        <li>Software Development</li>
+                                        <li>Data Analysis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-psychology" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Psychology</h2>
+                            <div class="course-details">
+                                <div class="course-overview">
+                                    <h3><i class="fas fa-brain"></i> Program Overview</h3>
+                                    <p>4-year program covering clinical, industrial, and developmental psychology with 300 hours of practicum.</p>
+                                </div>
+                                <div class="career-opportunities">
+                                    <h3><i class="fas fa-briefcase"></i> Career Paths</h3>
+                                    <ul>
+                                        <li>Psychometrician</li>
+                                        <li>Clinical Assistant / Mental Health Aide</li>
+                                        <li>Guidance Counselor Assistant</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="ba-psychology" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BA Psychology</h2>
+                            <div class="course-details">
+                                <div class="course-overview">
+                                    <h3><i class="fas fa-graduation-cap"></i> Program Focus</h3>
+                                    <p>Emphasizes psychological theory, research methods, and applications in social sciences.</p>
+                                </div>
+                                <div class="course-highlights">
+                                    <h3><i class="fas fa-flask"></i> Research Opportunities</h3>
+                                    <ul>
+                                        <li>Undergraduate Thesis or Capstone</li>
+                                        <li>Faculty-mentored research projects</li>
+                                        <li>Student-Led Research and Presentations</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-architecture" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Architecture</h2>
+                            <div class="course-details">
+                                <div class="course-overview">
+                                    <h3><i class="fas fa-ruler-combined"></i> Program Details</h3>
+                                    <p>5-year program with 2,000 hours of apprenticeship required before licensure exam.</p>
+                                </div>
+                                <div class="facilities">
+                                    <h3><i class="fas fa-drafting-compass"></i> Studio Facilities</h3>
+                                    <ul>
+                                        <li>24/7 access to design studios</li>
+                                        <li>Model-Making Workshops</li>
+                                        <li>CAD and Computer Labs</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-nursing" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Nursing</h2>
+                            <div class="course-details">
+                                <div class="clinical-training">
+                                    <h3><i class="fas fa-hospital"></i> Clinical Rotations</h3>
+                                    <ul>
+                                        <li>Medical-Surgical Nursing</li>
+                                        <li>Maternal and Child Health Nursing</li>
+                                        <li>Psychiatric and Mental Health Nursing</li>
+                                    </ul>
+                                </div>
+                                <div class="licensure">
+                                    <h3><i class="fas fa-award"></i> Licensure Exam</h3>
+                                    <p>2024 Passing Rate: 92% (National Average: 58%)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-education" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Secondary Education</h2>
+                            <div class="course-details">
+                                <div class="program-specializations">
+                                    <h3><i class="fas fa-chalkboard-teacher"></i> Majors Offered</h3>
+                                    <ul>
+                                        <li><strong>Science:</strong> Biology, Chemistry, Physics</li>
+                                        <li><strong>English:</strong> Literature, Linguistics</li>
+                                        <li><strong>Mathematics:</strong> Advanced Calculus, Statistics</li>
+                                        <li><strong>Filipino:</strong> Panitikan, Wika</li>
+                                    </ul>
+                                </div>
+                                <div class="teaching-practice">
+                                    <h3><i class="fas fa-school"></i> Teaching Practicum</h3>
+                                    <p>300 - 600 hours of supervised teaching in partner high schools</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-civil-eng" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Civil Engineering</h2>
+                            <div class="course-details">
+                                <div class="specializations">
+                                    <h3><i class="fas fa-bridge"></i> Specializations</h3>
+                                    <ul>
+                                        <li>Structural Engineering</li>
+                                        <li>Transportation Engineering</li>
+                                        <li>Hydraulics and Water Resources</li>
+                                    </ul>
+                                </div>
+                                <div class="lab-facilities">
+                                    <h3><i class="fas fa-hard-hat"></i> Lab Facilities</h3>
+                                    <ul>
+                                        <li>Materials Testing Laboratory</li>
+                                        <li>Hydraulics and Fluid Mechanics Lab</li>
+                                        <li>Surveying and Geomatics Lab</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-mechanical-eng" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Mechanical Engineering</h2>
+                            <div class="course-details">
+                                <div class="curriculum">
+                                    <h3><i class="fas fa-cogs"></i> Key Courses</h3>
+                                    <ul>
+                                        <li>Thermodynamics (1 & 2)</li>
+                                        <li>Machine Design (1 & 2)</li>
+                                        <li>Mechanical Systems (Kinematics & Dynamics of Machinery)</li>
+                                        <li>CAD (Computer-Aided Design) / Solid Modeling</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <div id="bs-geodetic-eng" class="course-modal">
+                        <div class="modal-content">
+                            <span class="close-modal">&times;</span>
+                            <h2>BS Geodetic Engineering</h2>
+                            <div class="course-details">
+                                <div class="fieldwork">
+                                    <h3><i class="fas fa-map-marked-alt"></i> Fieldwork Component</h3>
+                                    <p>Extensive training in:</p>
+                                    <ul>
+                                        <li>Surveying Laboratory</li>
+                                        <li>GPS Technology</li>
+                                        <li>Geographic Information Systems (GIS) and Remote Sensing Lab</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>               
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>About ISCP</h3>
+                    <p>International State College of the Philippines is committed to excellence in teaching, research, and public service.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#admission">Admission</a></li>
+                        <li><a href="#enrollment">Enrollment</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#">Student Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 3311, Rizal Santiago City</li>
+                        <li><i class="fas fa-phone"></i> (02) 1234-5678</li>
+                        <li><i class="fas fa-envelope"></i> info@iscp.edu.ph</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 International State College of the Philippines. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
